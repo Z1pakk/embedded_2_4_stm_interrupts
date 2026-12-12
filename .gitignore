@@ -1,0 +1,18 @@
+# Build output
+Debug/
+Release/
+*.elf
+*.map
+*.list
+*.o
+*.d
+*.su
+*.cyclo
+
+# IDE, per machine
+.metadata/
+*.launch
+language.settings.xml
+
+# CubeMX backups
+*.bak
